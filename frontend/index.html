@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>SOL LASH</title>
+  
+  <!-- Fontes Google -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Jost:wght@400;500&display=swap" rel="stylesheet">
+  
+  <!-- Estilos -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- Tela de Login -->
+  <main id="tela-login" class="login">
+    <form id="form-login" class="login-card" novalidate>
+      <div class="sol" aria-hidden="true"></div>
+      
+      <div class="marca">
+        <span class="marca-nome">SOL LASH</span>
+        <span class="marca-tag">CÍLIOS • SOBRANCELHAS • BELEZA</span>
+      </div>
+
+      <label>
+        Usuário
+        <input id="login-usuario" autocomplete="username" required>
+      </label>
+
+      <label>
+        Senha
+        <span class="senha">
+          <input id="login-senha" type="password" autocomplete="current-password" required>
+          <button type="button" id="ver-senha" class="link">Mostrar</button>
+        </span>
+      </label>
+
+      <p id="login-erro" class="erro" role="alert" hidden></p>
+      <button class="btn" type="submit">Entrar</button>
+    </form>
+  </main>
+
+  <!-- Aplicação SPA (Após autenticação) -->
+  <div id="app" hidden>
+    <header class="barra">
+      <span class="marca-nome">SOL LASH</span>
+      <nav id="menu" class="menu" aria-label="Principal"></nav>
+      <button id="sair" class="sair" type="button">Sair</button>
+    </header>
+
+    <main id="conteudo" class="conteudo"></main>
+  </div>
+
+  <!-- Modal Global de Formulários -->
+  <dialog id="modal" class="modal">
+    <form id="form-modal" novalidate>
+      <h2 id="modal-titulo"></h2>
+      <div id="modal-campos"></div>
+      <p id="modal-erro" class="erro" role="alert" hidden></p>
+      
+      <div class="modal-acoes">
+        <button type="button" class="btn btn-claro" id="modal-cancelar">Voltar</button>
+        <button type="submit" class="btn">Salvar</button>
+      </div>
+    </form>
+  </dialog>
+
+  <!-- Toast de Notificações / Avisos -->
+  <div id="aviso" class="aviso" role="status" aria-live="polite"></div>
+
+  <!-- Scripts -->
+  <script src="js/script.js"></script>
+</body>
+</html>
