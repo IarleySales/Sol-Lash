@@ -1,94 +1,159 @@
-<<<<<<< HEAD
 # SOL LASH
 
 Sistema de gerenciamento para salão de beleza.
 
 ## Sobre o projeto
 
-O SOL LASH é um sistema desenvolvido para auxiliar na administração de um salão de beleza, facilitando a organização de agendamentos, clientes, serviços e informações financeiras.
+O **SOL LASH** é uma aplicação web desenvolvida para auxiliar na administração de um salão de beleza, facilitando o controle de clientes, serviços, agendamentos e informações financeiras.
+
+O sistema foi desenvolvido com foco em praticidade, organização e facilidade de utilização, permitindo que a administração do estabelecimento seja realizada em um único ambiente.
 
 ## Funcionalidades
 
-- Gerenciamento de clientes.
-- Cadastro e gerenciamento de serviços.
-- Agendamento de horários.
-- Controle financeiro.
-- Dashboard com informações do salão.
+- **Autenticação:** acesso ao sistema por meio de usuário e senha.
+- **Dashboard:** visualização de informações gerais do estabelecimento.
+- **Clientes:** cadastro, consulta, edição e exclusão de clientes.
+- **Serviços:** gerenciamento dos serviços oferecidos pelo salão.
+- **Agendamentos:** organização e acompanhamento dos horários e atendimentos.
+- **Financeiro:** registro e consulta de movimentações financeiras.
 
 ## Tecnologias utilizadas
 
-- HTML
-- CSS
+### Frontend
+- HTML5
+- CSS3
 - JavaScript
+
+### Backend
 - Node.js
 - Express
+- Express Session
+- Bcrypt.js
+
+### Banco de dados
 - PostgreSQL
+- Supabase
 
-## Como executar
+### Hospedagem
+- Render
 
-1. Clone o repositório:
+## Estrutura do projeto
 
-   ```bash
-   git clone https://github.com/IarleySales/Sol-Lash.git
-   ```
+```text
+SOL-LASH/
+│
+├── backend/
+│   ├── database/
+│   ├── routes/
+│   └── server.js
+│
+├── frontend/
+│   ├── css/
+│   ├── js/
+│   └── index.html
+│
+├── docs/
+│   └── imagens/
+│
+├── .env.example
+├── .gitignore
+├── package.json
+├── package-lock.json
+├── Readme.md
+├── alterar-senha.js
+└── criar-usuarios.js
+```
 
-2. Entre na pasta:
+## Como executar localmente
 
-   ```bash
-   cd Sol-Lash
-   ```
+### 1. Pré-requisitos
 
-3. Instale as dependências:
+Antes de começar, é necessário ter instalado:
 
-   ```bash
-   npm install
-   ```
-
-4. Configure as variáveis de ambiente no arquivo `.env`.
-
-5. Inicie o servidor:
-
-   ```bash
-   npm run dev
-   ```
-
-## Status do projeto
-
-Em desenvolvimento.
-=======
-# SOL LASH
-
-Sistema de gerenciamento para salão de beleza.
-
-## Sobre o projeto
-
-O SOL LASH é um sistema desenvolvido para auxiliar na administração de um salão de beleza, permitindo organizar agendamentos, clientes e informações financeiras.
-
-## Tecnologias utilizadas
-
-- HTML, CSS e JavaScript
 - Node.js
-- Express
-- PostgreSQL
-- bcryptjs
+- npm
+- Git
 
-## Como executar
+### 2. Clonar o repositório
 
-1. Instale as dependências:
+```bash
+git clone https://github.com/IarleySales/Sol-Lash.git
+```
 
-   ```bash
-   npm install
-   ```
+Entre na pasta do projeto:
 
-2. Configure as variáveis de ambiente no arquivo `.env`.
+```bash
+cd Sol-Lash
+```
 
-3. Inicie o servidor em modo de desenvolvimento:
+### 3. Instalar as dependências
 
-   ```bash
-   npm run dev
-   ```
+```bash
+npm install
+```
 
-## Status
+### 4. Configurar as variáveis de ambiente
 
-Em desenvolvimento.
->>>>>>> 13e96c9 (Prepare SOL LASH for academic presentation)
+Crie um arquivo `.env` na raiz do projeto, utilizando o `.env.example` como referência.
+
+Configure as seguintes variáveis:
+
+```env
+DB_USER=
+DB_HOST=
+DB_NAME=
+DB_PASSWORD=
+DB_PORT=5432
+DB_SSL=true
+
+SESSION_SECRET=
+
+PORT=3000
+```
+
+Preencha os valores de acordo com a configuração do banco de dados. Não compartilhe o arquivo `.env` nem publique suas credenciais.
+
+### 5. Executar a aplicação
+
+Para iniciar o servidor:
+
+```bash
+npm start
+```
+
+Para acessar localmente, abra:
+
+```text
+http://localhost:3000
+```
+
+## Demonstração online
+
+O SOL LASH está disponível para acesso pela internet:
+
+**[Acessar SOL LASH](https://sol-lash.onrender.com)**
+
+## Banco de dados
+
+O projeto utiliza PostgreSQL hospedado no Supabase.
+
+As informações de conexão são configuradas por meio de variáveis de ambiente, evitando a exposição de credenciais no código-fonte.
+
+## Segurança
+
+O projeto implementa mecanismos de segurança, incluindo:
+
+- Autenticação por usuário e senha.
+- Armazenamento de senhas utilizando hash com bcrypt.
+- Gerenciamento de sessões.
+- Cookies com configuração HTTP Only.
+- Consultas parametrizadas ao banco de dados.
+- Variáveis de ambiente para proteger credenciais e configurações sensíveis.
+
+## Objetivo acadêmico
+
+O SOL LASH foi desenvolvido como projeto acadêmico, com o objetivo de aplicar conhecimentos de desenvolvimento web, integração com banco de dados, organização de sistemas e implementação de funcionalidades de gerenciamento.
+
+---
+
+**Desenvolvido por Iarley Sales.**
