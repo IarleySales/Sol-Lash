@@ -13,8 +13,10 @@ const bcrypt = require('bcryptjs');
 const connectPgSimple = require('connect-pg-simple');
 
 const app = express();
-const PORT = process.env.PORT || 3000;
 
+app.set('trust proxy', 1);
+
+const PORT = process.env.PORT || 3000;
 // ==========================================
 // CONFIGURAÇÕES DO SERVIDOR
 // ==========================================
